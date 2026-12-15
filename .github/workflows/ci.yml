@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Python & config checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Compile server
+        run: python -m py_compile pentest_server.py
+
+      - name: Validate JSON files
+        run: |
+          python -m json.tool opencode.json > /dev/null
+          python -m json.tool .opencode/package.json > /dev/null
+
+      - name: Validate YAML files
+        run: |
+          pip install pyyaml
+          python - <<'EOF'
+          import yaml
+          for path in ("custom.yaml",):
+              with open(path, encoding="utf-8") as fh:
+                  yaml.safe_load(fh)
+          print("YAML OK")
+          EOF
+
+  docker:
+    name: Docker image build
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          load: true
+          tags: pentest-mcp-server:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Smoke test entrypoint
+        run: |
+          docker run --rm --entrypoint python3 pentest-mcp-server:ci -c "import mcp; print('mcp import OK')"

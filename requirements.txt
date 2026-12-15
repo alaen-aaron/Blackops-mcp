@@ -1,0 +1,6 @@
+mcp[cli]>=1.2.0,<2.0.0
+httpx
+python-docx
+reportlab
+fpdf2
+jinja2

@@ -1,0 +1,97 @@
+version: 2
+name: custom
+displayName: Custom MCP Servers
+registry:
+  pentest-mcp:
+    description: "Full Kali Linux pentest suite — nmap, sqlmap, nikto, gobuster, hydra, hashcat, nuclei, searchsploit and 60+ more tools for HTB and local lab testing"
+    title: "PwnBox Pentest Suite"
+    type: server
+    dateAdded: "2026-03-19T00:00:00Z"
+    image: pentest-mcp-server:latest
+    ref: ""
+    readme: ""
+    toolsUrl: ""
+    source: ""
+    upstream: ""
+    icon: ""
+    tools:
+      - name: nmap_quick
+      - name: nmap_full
+      - name: nmap_udp
+      - name: nmap_vuln
+      - name: nmap_os
+      - name: nmap_script
+      - name: masscan_scan
+      - name: arp_scan
+      - name: whois_lookup
+      - name: dns_enum
+      - name: subfinder_scan
+      - name: amass_enum
+      - name: dnsx_enum
+      - name: httpx_probe
+      - name: theharvester_osint
+      - name: whatweb_scan
+      - name: wafw00f_scan
+      - name: sslscan_tls
+      - name: testssl_scan
+      - name: nikto_scan
+      - name: dirb_scan
+      - name: dirsearch_scan
+      - name: gobuster_dir
+      - name: gobuster_vhost
+      - name: gobuster_dns
+      - name: feroxbuster_scan
+      - name: ffuf_fuzz
+      - name: arjun_params
+      - name: wpscan_scan
+      - name: sqlmap_scan
+      - name: sqlmap_dump
+      - name: sqlmap_shell
+      - name: commix_scan
+      - name: enum4linux_scan
+      - name: enum4linux_ng
+      - name: smb_list
+      - name: smbmap_enum
+      - name: nfs_showmount
+      - name: snmpwalk_enum
+      - name: ldapsearch_enum
+      - name: redis_scan
+      - name: hydra_ssh
+      - name: hydra_http
+      - name: hydra_ftp
+      - name: hydra_rdp
+      - name: hydra_mysql
+      - name: ncrack_brute
+      - name: medusa_brute
+      - name: searchsploit_search
+      - name: searchsploit_detail
+      - name: searchsploit_copy
+      - name: nuclei_scan
+      - name: msfvenom_payload
+      - name: evil_winrm
+      - name: impacket_secretsdump
+      - name: impacket_getnpusers
+      - name: hash_identify
+      - name: john_crack
+      - name: hashcat_crack
+      - name: full_scan
+      - name: generate_report
+      - name: list_reports
+      - name: read_report
+      - name: ping_host
+      - name: traceroute_host
+      - name: curl_request
+      - name: netcat_banner
+      - name: list_tools
+    metadata:
+      category: automation
+      tags:
+        - pentesting
+        - security
+        - htb
+        - kali
+        - nmap
+        - sqlmap
+        - nuclei
+      license: MIT
+      owner: local

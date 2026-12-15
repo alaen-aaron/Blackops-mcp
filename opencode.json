@@ -1,0 +1,20 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "experimental": {
+    "mcp_timeout": 30000
+  },
+  "mcp": {
+    "pentest-mcp": {
+      "type": "local",
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "-i",
+        "--network=host",
+        "pentest-mcp-server:latest"
+      ],
+      "enabled": true
+    }
+  }
+}
