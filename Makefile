@@ -13,7 +13,7 @@ shell: ## Open an interactive shell inside the image
 
 test: ## Compile-check and validate configuration files
 	python3 -m py_compile pentest_server.py
-	python3 -c "import json,sys; json.load(open('opencode.json')); json.load(open('.opencode/package.json')); print('JSON OK')"
+	python3 -c "import json; json.load(open('opencode.json')); print('JSON OK')"
 
 clean: ## Remove the local Docker image
 	-docker rmi $(IMAGE)

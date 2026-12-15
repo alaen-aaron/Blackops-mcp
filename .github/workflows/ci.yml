@@ -33,7 +33,6 @@ jobs:
       - name: Validate JSON files
         run: |
           python -m json.tool opencode.json > /dev/null
-          python -m json.tool .opencode/package.json > /dev/null
 
       - name: Validate YAML files
         run: |
