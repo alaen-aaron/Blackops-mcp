@@ -399,3 +399,5 @@ Built on the shoulders of [Kali Linux](https://www.kali.org), [Model Context Pro
 **If BlackOps MCP helps your authorized testing, consider giving it a ⭐**
 
 </div>
+
+[![M8ven Verified](https://m8ven.ai/badge/mcp/alaen-aaron-blackops-mcp-gg8468?variant=verified&v=50cf9bc380b9a15fa7ff289ed052242d)](https://m8ven.ai/mcp/alaen-aaron-blackops-mcp-gg8468?s=readme)
