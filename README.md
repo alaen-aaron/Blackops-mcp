@@ -11,6 +11,7 @@
 [![MCP](https://img.shields.io/badge/MCP-FastMCP-8A2BE2)](https://modelcontextprotocol.io)
 [![Tools](https://img.shields.io/badge/tools-68-brightgreen)](#-tool-catalog)
 [![Platform](https://img.shields.io/badge/platform-Kali%20Linux-557C94?logo=kali-linux&logoColor=white)](https://www.kali.org)
+[![M8ven Verified](https://m8ven.ai/badge/mcp/alaen-aaron-blackops-mcp-gg8468?variant=verified&v=50cf9bc380b9a15fa7ff289ed052242d)](https://m8ven.ai/mcp/alaen-aaron-blackops-mcp-gg8468?s=readme)
 
 [Features](#-features) · [Architecture](#-architecture) · [Tool Catalog](#-tool-catalog) · [Quick Start](#-quick-start) · [Usage](#-usage) · [Security](#️-security--legal)
 
@@ -400,4 +401,3 @@ Built on the shoulders of [Kali Linux](https://www.kali.org), [Model Context Pro
 
 </div>
 
-[![M8ven Verified](https://m8ven.ai/badge/mcp/alaen-aaron-blackops-mcp-gg8468?variant=verified&v=50cf9bc380b9a15fa7ff289ed052242d)](https://m8ven.ai/mcp/alaen-aaron-blackops-mcp-gg8468?s=readme)
